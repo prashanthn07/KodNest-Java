@@ -4,5 +4,4 @@ public class switch3 {
         String res = (age >= 18) ? "Eligible for Vote" : "Not-Eligible for Vote";
         System.out.println(res);
     }
-    
 }
