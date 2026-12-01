@@ -1,5 +1,5 @@
 public class StudentInfo {
-    
+
     public static void main(String[] args) {
         String studentName = "Rahul";
         int age = 22;
