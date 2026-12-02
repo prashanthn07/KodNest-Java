@@ -1,7 +1,7 @@
 import java.util.Scanner;
+
 public class Demo5 {
-    public static void main(String[] args){
-        
+    public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
 
         System.out.println("Enter byte value: ");
@@ -31,6 +31,7 @@ public class Demo5 {
         System.out.println("Enter boolean value: ");
         boolean g = scan.nextBoolean();
         System.out.println("Boolean value is: " + g);
+
+        scan.close();
     }
-    
 }
