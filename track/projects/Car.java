@@ -1,10 +1,10 @@
 package track.projects;
 
 public class Car {
-    private String brand;
-    private String model;
-    private double price;
-    private int manufacturingYear;
+    String brand;
+    String model;
+    double price;
+    int manufacturingYear;
 
     public Car(String brand, String model, double price) {
         this(brand, model, price, 2026);
@@ -29,7 +29,7 @@ public class Car {
     }
 
     public static void main(String[] args) {
-        
+       
         Car car1 = new Car("Hyundai", "i20", 850000.0);
         Car car2 = new Car("Tata", "Nexon", 1150000.0, 2025);
 
@@ -40,6 +40,7 @@ public class Car {
         car2.displayDetails();
         System.out.println("Discounted Price  : " + car2.priceAfterDiscount(8.0));
         System.out.println("----------------------------------");
-    }
-}
 
+    }
+    
+}
